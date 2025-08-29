@@ -64,5 +64,5 @@ Click below to download and install the latest version:
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/prince6387/mood-mate.git
+git clone (https://github.com/Anmolchauhan802/MOOD-TRACKER)
 cd mood-mate
