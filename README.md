@@ -33,9 +33,7 @@ Click below to download and install the latest version:
 
 | Name           | GitHub                                     | Email                             | Registration No
 |----------------|---------------------------------------------|-----------------------------------|------------------------------|
-| Prince Yadav   | [@prince6387](https://github.com/prince6387) | theprinceyadav3132@gmail.com    |12206280
-| Gautam Sharma  | [@gautamsharma8](https://github.com/Gautamsharma8) |gautam.sharma5217@gmail.com|12216496
-| Aditya Jaiswal | [adityajais3](https://github.com/adityajais3) |Adityajaiswallis3@gmail.com|12216462
+| ANMOL CHAUHAN   | [https://github.com/Anmolchauhan802/MOOD-TRACKER] | anmol.333333.0@gmail.com    |12212615
 
 ## ✨ Features
 
