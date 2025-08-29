@@ -29,7 +29,7 @@ Click below to download and install the latest version:
 
 ---
 
-# 👥 Project Collaborator
+# 👥 Project Developer
 
 | Name           | GitHub                                     | Email                             | Registration No
 |----------------|---------------------------------------------|-----------------------------------|------------------------------|
